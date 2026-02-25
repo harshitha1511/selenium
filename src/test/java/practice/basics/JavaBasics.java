@@ -20,5 +20,7 @@ public class JavaBasics
 		String dateRequired=sim.format(cal.getTime());
 		System.out.println(dateRequired);
 		
+		System.out.println("java basics");
+		
 	}
 }
